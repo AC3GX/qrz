@@ -2,7 +2,7 @@
 
 A high-tech, responsive "Radio Shack Console" style dashboard homepage for amateur radio callsign **AC3GX**. This website is built as a single, self-contained HTML file designed for fast loading, clean visuals, and complete offline capability.
 
-## 🚀 Features
+## Features
 
 - **Branding & Console Aesthetic:** Sleek tactical dark theme with glowing neon LED accents and transceiver-like dashboards.
 - **UTC & Local Clocks:** Real-time clock displays with a pulsing second indicator.
@@ -18,7 +18,7 @@ A high-tech, responsive "Radio Shack Console" style dashboard homepage for amate
   - **Drag & Drop Layout Reordering:** Reorder panels within or across layout columns via drag-and-drop actions, persistently saved to local browser storage.
   - **Resizable Inner Viewports:** Vertical resizability on scroll boxes (QSO logs, blog post cards feed, text overlay editor textareas, post viewer) with full flexbox-stretching support when parent cards are scaled.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Structure:** Semantic HTML5
 - **Styling:** Vanilla CSS3 (CSS Grid & Flexbox, responsive design, custom properties, animations)
@@ -26,7 +26,7 @@ A high-tech, responsive "Radio Shack Console" style dashboard homepage for amate
 - **Audio:** Web Audio API (Synthesized tone generator)
 - **Data:** Web Storage API (LocalStorage)
 
-## 📖 How to Use
+## How to Use
 
 1. Clone or download this repository.
 2. Double-click the `index.html` file to open it in any web browser (Chrome, Firefox, Safari, Edge).
